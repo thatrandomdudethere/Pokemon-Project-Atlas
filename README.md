@@ -2,7 +2,7 @@
 
 A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and Unova in one continuous adventure.
 
-[**Download v2.0 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.0.zip) · [Game website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md)
+[**Download v2.0 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.0.zip) · [v2.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md)
 
 ![Project Atlas v2.0 title screen](docs/assets/project-atlas-title.png)
 
@@ -29,7 +29,7 @@ More features and improvements are planned for future updates.
 
 If updating an existing game, back up your regular in-game save first. Copy it alongside the new game using your emulator's save naming convention, restart the emulator and choose **Continue** on the title screen. Use fresh save states with this build.
 
-The [original v1.0 download](docs/downloads/Pokemon-World-v1.0.gba) is also available.
+Browse the [v1.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v1/) and the [original v1.0 download](docs/downloads/Pokemon-World-v1.0.gba).
 
 ## About this repository
 

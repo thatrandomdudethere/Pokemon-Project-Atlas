@@ -5,3 +5,12 @@
 .region-view.opening-preview{max-width:420px}
 .opening-preview figcaption{display:block}
 @media(max-width:600px){.region-strip{grid-template-columns:repeat(2,1fr)}}
+
+/* Browse published editions. */
+header{flex-wrap:wrap}
+.version-switch{display:flex;align-items:center;gap:4px;padding:4px;border:1px solid var(--line);border-radius:6px;flex-shrink:0}
+.version-switch a{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:3px;font-weight:750;color:var(--ink)}
+.version-switch a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.version-switch a:not([aria-current="page"]):hover{background:var(--green)}
+.version-switch span{font-size:10px;font-weight:600}
+@media(max-width:600px){header .version-switch{gap:4px;align-self:flex-start}}
