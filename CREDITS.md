@@ -1,6 +1,6 @@
 # Credits
 
-- Pokémon World: Srikar.
+- Pokémon Project Atlas (formerly Pokémon World): Srikar.
 - Engine: [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion), built on [pret/pokeemerald](https://github.com/pret/pokeemerald).
 - Map artwork: the Hoenn/Kanto map assets, [pret/pokecrystal](https://github.com/pret/pokecrystal) and [pret/pokeplatinum](https://github.com/pret/pokeplatinum).
 

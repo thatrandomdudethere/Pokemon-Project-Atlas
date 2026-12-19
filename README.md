@@ -1,32 +1,42 @@
-# Pokémon World v1.0
+# Pokémon Project Atlas v2.0
 
-A GBA fan game by Srikar. Explore **Hoenn, Kanto, Johto and Sinnoh** in one adventure and one save.
+A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and Unova in one continuous adventure.
 
-## Download & play
+[**Download v2.0 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.0.zip) · [Game website](https://thatrandomdudethere.github.io/Pokemon_World/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon_World/issues/new?template=bug_report.md)
 
-[Visit the game website](https://thatrandomdudethere.github.io/Pokemon_World/) or [download v1.0](docs/downloads/Pokemon-World-v1.0.gba).
+![Project Atlas v2.0 title screen](docs/assets/project-atlas-title.png)
 
-Open the game in a GBA emulator such as mGBA or DotPlay. If updating, back up your save, keep the existing game filename, restart your emulator and choose **Continue** on the Pokémon title screen. Avoid quick states made with an older build.
+## What's new in v2.0
 
-![World map](docs/assets/overview.png)
+- Explore six regions with their own starters, Pokédexes, Gym Leaders and Champions.
+- Investigate the original Project Atlas storyline and challenge the World League after becoming Champion in all six regions.
+- Zoom into the six-region Town Map and use the available ferry and Fly destinations.
+- Discover Mega Stones and the hidden Mega Ring, available in Meteor Falls after defeating the Hoenn Champion.
+- Experience Dynamax, Gigantamax and signature G-Max moves.
+- Choose Normal or Impossible difficulty.
+- Enjoy a new animated opening, title artwork and updated default menu and dialogue frames.
+- The Cave of Origin reopens after the Hoenn Champion battle, and Shiny Charm, Repel and Lure effects renew independently.
 
-## Features
+![Six-region in-game Town Map](docs/assets/overview.png)
 
-- Four regions, with a Town Map available from the beginning.
-- First visits safely store the old party in Someone’s PC.
-- Up to two Pokémon from other regions can be retrieved into the party.
-- A collection of regional Pokédex entries.
-- Earned Mega reward recovery.
-- Dynamax and Gigantamax, with compatible Pokémon selected through the Dynamax Band.
+More features and improvements are planned for future updates.
+
+## Download and play
+
+1. Download and extract the v2.0 ZIP.
+2. Open the GBA game in a compatible emulator such as mGBA or DotPlay.
+3. Enjoy the adventure.
+
+If updating an existing game, back up your regular in-game save first. Copy it alongside the new game using your emulator's save naming convention, restart the emulator and choose **Continue** on the title screen. Use fresh save states with this build.
+
+The [original v1.0 download](docs/downloads/Pokemon-World-v1.0.gba) is also available.
 
 ## About this repository
 
-This repository distributes the website, screenshots and finished game download. The editable game source is private and is not included. Visitors cannot change this repository without the owner granting permission. Downloaded copies can be copied or modified independently.
+This repository distributes the finished game, website and screenshots. The editable game source is kept private. Repository contributions require the owner's permission.
 
-Report problems through [Issues](https://github.com/thatrandomdudethere/Pokemon_World/issues/new?template=bug_report.md).
+See [CREDITS.md](CREDITS.md). Pokémon Project Atlas is an unofficial fan project.
 
-## Credits
+v2.0 ROM SHA-256
 
-See [CREDITS.md](CREDITS.md). This is an unofficial fan project.
-
-Game SHA-256: `7bc94abbac6696d80bf052a63ae6e65a27ebc040a143823e97edc7df994ff797`.
+`1328bfab47cd5c503ffb411bc1f374cefa680dbdff07ed7959ec237d0f3548a3`

@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a reproducible problem in Pokémon World
+about: Report a reproducible problem in Pokémon Project Atlas
 title: ''
 labels: ''
 assignees: ''
