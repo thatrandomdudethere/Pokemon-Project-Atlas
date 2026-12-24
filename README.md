@@ -8,6 +8,8 @@ A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and U
 
 ## What's new in v2.1
 
+- **Safari Zone** — Running out of steps or Safari Balls, or choosing Retire, now returns you to Fuchsia City in Kanto or Route 121 in Hoenn.
+- **Kanto Victory Road** — If an older save still has Cobalion blocking the stairs on 3F, choose **Continue** in this build to clear the path.
 - Meet Professor Linden and choose any of the six regions as your starting point. Each Champion title unlocks the next destination.
 - Defeat the six regional Champions and finish the Project Atlas story before challenging the World League.
 - Explore repaired paths, beaches and tree scenery in Kalos, Sinnoh and Unova.
@@ -49,4 +51,4 @@ See [CREDITS.md](CREDITS.md). Pokémon Project Atlas is an unofficial fan projec
 
 v2.1 ROM SHA-256
 
-`8a111b0cadb8512565a090df2d4260c486c762c5e35d95d621deb7b29fae7beb`
+`9dcc3c23f1e3af2dfd66387f1f5545f4bd889a17892542f8cb83543a72d0c6be`
