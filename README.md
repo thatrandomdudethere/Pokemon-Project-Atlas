@@ -8,6 +8,7 @@ A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and U
 
 ## What's new in v2.1
 
+- **Visual fixes** — Restored tree canopies and corrected Poké Mart roofs in Kalos, Sinnoh and Unova. Reworked walls, stairs and furniture in 88 Sinnoh house layouts. Choose **Continue** to refresh the scenery in an older save.
 - **Safari Zone** — Running out of steps or Safari Balls, or choosing Retire, now returns you to Fuchsia City in Kanto or Route 121 in Hoenn.
 - **Kanto Victory Road** — If an older save still has Cobalion blocking the stairs on 3F, choose **Continue** in this build to clear the path.
 - Meet Professor Linden and choose any of the six regions as your starting point. Each Champion title unlocks the next destination.
@@ -51,4 +52,4 @@ See [CREDITS.md](CREDITS.md). Pokémon Project Atlas is an unofficial fan projec
 
 v2.1 ROM SHA-256
 
-`9dcc3c23f1e3af2dfd66387f1f5545f4bd889a17892542f8cb83543a72d0c6be`
+`6a2012b2d846f0f179c0f5e378eaf29ae1ab059f1db0c05eea8107941c2926f4`
