@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Pokémon Project Atlas v2.1. Explore Hoenn, Kanto, Johto, Sinnoh, Kalos and Unova in a single GBA adventure.">
+  <meta name="theme-color" content="#173e34">
+  <title>Pokémon Project Atlas v2.1 — Six regions. One journey.</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#"><span class="ball" aria-hidden="true"></span>POKÉMON PROJECT ATLAS</a>
+  <nav class="version-switch" aria-label="Game versions"><a href="../v1/">v1.0</a><a href="../v2/">v2.0</a><a href="../v2.1/" aria-current="page">v2.1 <span>Latest</span></a></nav>
+  <nav aria-label="Main navigation">
+    <a href="#regions">Regions</a>
+    <a href="#play">Play guide</a>
+    <a href="https://github.com/thatrandomdudethere/Pokemon-Project-Atlas">GitHub ↗</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">A GBA ADVENTURE · VERSION 2.1</p>
+      <h1>Six regions.<br>One <em>journey.</em></h1>
+      <p class="intro">Choose your starting region, build a local team and earn each Champion title to open the next leg of your journey. Follow the Project Atlas story across all six regions and qualify for the World League.</p>
+      <div class="actions">
+        <a class="button" href="../downloads/Pokemon-Project-Atlas-v2.1.zip" download>Download v2.1 <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="#regions">Explore the world ↓</a>
+      </div>
+      <p class="small">An unofficial fan project by Srikar</p>
+    </div>
+    <figure class="atlas">
+      <div class="screen-head"><span>POKÉMON PROJECT ATLAS</span><span class="light" aria-hidden="true"></span></div>
+      <img src="../assets/project-atlas-v2.1-title.png" width="240" height="160" alt="Pokémon Project Atlas v2.1 title screen over a mountain valley at night">
+      <figcaption>The Project Atlas v2.1 title screen.</figcaption>
+    </figure>
+  </section>
+  <div class="region-strip" aria-label="Included regions">
+    <span>HOENN</span><span>KANTO</span><span>JOHTO</span><span>SINNOH</span><span>KALOS</span><span>UNOVA</span>
+  </div>
+  <section class="section region-section" id="regions">
+    <div>
+      <h2>A new shore.<br>A fresh start.</h2>
+      <p>On your first visit to a new region, your previous team moves safely into Someone’s PC so you can choose a regional starter.</p>
+      <p>Bring back old favourites when you’re ready. The PC allows up to two Pokémon from other regions in your party. Each regional Pokédex joins your collection.</p>
+      <div class="tabs" role="tablist" aria-label="Region maps">
+        <button role="tab" id="tab-overview" aria-controls="region-panel" aria-selected="true" data-region="overview">World</button>
+        <button role="tab" id="tab-hoenn" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="hoenn">Hoenn</button>
+        <button role="tab" id="tab-kanto" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="kanto">Kanto</button>
+        <button role="tab" id="tab-johto" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="johto">Johto</button>
+        <button role="tab" id="tab-sinnoh" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="sinnoh">Sinnoh</button>
+        <button role="tab" id="tab-kalos" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="kalos">Kalos</button>
+        <button role="tab" id="tab-unova" aria-controls="region-panel" aria-selected="false" tabindex="-1" data-region="unova">Unova</button>
+      </div>
+    </div>
+    <figure class="region-view" id="region-panel" role="tabpanel" aria-labelledby="tab-overview">
+      <img id="region-map" data-map-root="../assets/" src="../assets/overview.png" width="240" height="160" alt="Six-region Town Map in Pokémon Project Atlas">
+      <figcaption><strong id="region-name">World map</strong><span id="region-caption">Find your location and explore all six regions.</span></figcaption>
+    </figure>
+  </section>
+  <section class="section updates" id="updates">
+    <div class="section-heading">
+      <p class="eyebrow">WHAT'S NEW IN V2.1</p>
+      <h2>Choose where<br>your journey begins.</h2>
+      <figure class="region-view opening-preview">
+        <img src="../assets/professor-linden.png" width="240" height="160" alt="Professor Linden introduces Project Atlas and its six regions">
+        <figcaption>Meet Professor Linden in the new introduction.</figcaption>
+      </figure>
+    </div>
+    <div class="feature-list">
+      <article><div><h3>Start in any of the six regions</h3><p>Meet Professor Linden, pick your starting region and earn each Champion title to unlock the next destination.</p></div></article>
+      <article><div><h3>Voss and the World League</h3><p>Defeat the six regional Champions and finish the Project Atlas story before challenging the World League.</p></div></article>
+      <article><div><h3>Repaired paths and scenery</h3><p>Explore repaired roads and beaches in Kalos and Sinnoh, and complete tree scenery in Kalos, Sinnoh and Unova.</p></div></article>
+      <article><div><h3>Impossible mode recovery</h3><p>Open <strong>Mode</strong> in the Start menu while playing Impossible mode to return permanently to Normal. The confirmation defaults to cancel.</p></div></article>
+      <article><div><h3>Capture and storage fix</h3><p>Pokémon temporarily benched during battle keep their party slots. If your party and PC are full, the game stops you from throwing a Poké Ball.</p></div></article>
+    </div>
+  </section>
+  <section class="section play" id="play">
+    <div>
+      <p class="eyebrow">BEFORE YOU SET OFF</p>
+      <h2>Ready to play?</h2>
+      <p>Download and extract the ZIP, then open the GBA game in your emulator.</p>
+      <a class="button" href="../downloads/Pokemon-Project-Atlas-v2.1.zip" download>Download v2.1 <span aria-hidden="true">↓</span></a>
+      <p class="small">ZIP package · 19 MB · Includes the game, readme and checksum</p>
+      <a class="text-link" href="../v2/">Previous v2.0 release</a>
+    </div>
+    <div class="guide">
+      <article><h3>Updating an existing game</h3><p>Back up your regular in-game save. Copy it alongside the new game using your emulator’s save naming convention, restart your emulator and choose <strong>Continue</strong> on the title screen. Create fresh quick states in the new build.</p></article>
+      <article><h3>Map controls</h3><p><kbd>A</kbd> Zoom into a region <span>·</span> <kbd>SELECT</kbd> Switch regions<br><kbd>D-pad</kbd> Browse towns <span>·</span> <kbd>B</kbd> Back / close</p></article>
+      <article><h3>Dynamax &amp; G-Max</h3><p>Remove held Mega Stones or Z-Crystals first. Dynamax lasts three turns. Use the Band to turn a compatible Pokémon’s Gigantamax power on or off.</p></article>
+    </div>
+  </section>
+  <section class="report">
+    <div>
+      <p class="eyebrow">MORE UPDATES ARE PLANNED</p>
+      <h2>Found a bug?</h2>
+      <p>Tell us where it happened, what you expected and the steps to reproduce it.</p>
+    </div>
+    <a class="button" href="https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md">Report a bug ↗</a>
+  </section>
+</main>
+<footer>
+  <span>POKÉMON PROJECT ATLAS · v2.1</span>
+  <p>Built with <a href="https://github.com/rh-hideout/pokeemerald-expansion">pokeemerald-expansion</a> and the work of <a href="https://github.com/pret">pret</a>. Pokémon and related names belong to their respective owners. This is an unofficial fan project.</p>
+  <a href="https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/blob/main/CREDITS.md">Project credits ↗</a>
+</footer>
+</body>
+</html>

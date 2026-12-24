@@ -1,12 +1,22 @@
-# Pokémon Project Atlas v2.0
+# Pokémon Project Atlas v2.1
 
 A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and Unova in one continuous adventure.
 
-[**Download v2.0 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.0.zip) · [v2.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md)
+[**Download v2.1 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.1.zip) · [v2.1 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2.1/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md)
 
-![Project Atlas v2.0 title screen](docs/assets/project-atlas-title.png)
+![Project Atlas v2.1 title screen](docs/assets/project-atlas-v2.1-title.png)
 
-## What's new in v2.0
+## What's new in v2.1
+
+- Meet Professor Linden and choose any of the six regions as your starting point. Each Champion title unlocks the next destination.
+- Defeat the six regional Champions and finish the Project Atlas story before challenging the World League.
+- Explore repaired paths, beaches and tree scenery in Kalos, Sinnoh and Unova.
+- Choose **Mode** in the Start menu while playing Impossible mode to return permanently to Normal.
+- Capture and storage checks now account for temporarily benched Pokémon, including when your PC is full.
+
+![The six starting region choices in Project Atlas](docs/assets/starting-region-choice.png)
+
+## Features
 
 - Explore six regions with their own starters, Pokédexes, Gym Leaders and Champions.
 - Investigate the original Project Atlas storyline and challenge the World League after becoming Champion in all six regions.
@@ -23,13 +33,13 @@ More features and improvements are planned for future updates.
 
 ## Download and play
 
-1. Download and extract the v2.0 ZIP.
+1. Download and extract the v2.1 ZIP.
 2. Open the GBA game in a compatible emulator such as mGBA or DotPlay.
 3. Enjoy the adventure.
 
 If updating an existing game, back up your regular in-game save first. Copy it alongside the new game using your emulator's save naming convention, restart the emulator and choose **Continue** on the title screen. Use fresh save states with this build.
 
-Browse the [v1.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v1/) and the [original v1.0 download](docs/downloads/Pokemon-World-v1.0.gba).
+Earlier versions are available on their own pages. [v2.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2/) · [v2.0 download](docs/downloads/Pokemon-Project-Atlas-v2.0.zip) · [v1.0 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v1/) · [v1.0 download](docs/downloads/Pokemon-World-v1.0.gba)
 
 ## About this repository
 
@@ -37,6 +47,6 @@ This repository distributes the finished game, website and screenshots. The edit
 
 See [CREDITS.md](CREDITS.md). Pokémon Project Atlas is an unofficial fan project.
 
-v2.0 ROM SHA-256
+v2.1 ROM SHA-256
 
-`1328bfab47cd5c503ffb411bc1f374cefa680dbdff07ed7959ec237d0f3548a3`
+`8a111b0cadb8512565a090df2d4260c486c762c5e35d95d621deb7b29fae7beb`
