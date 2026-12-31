@@ -2,7 +2,7 @@
 
 A GBA fan game by Srikar. Travel across Hoenn, Kanto, Johto, Sinnoh, Kalos and Unova in one continuous adventure.
 
-[**Download v2.2.1 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.2.1.zip) · [v2.2.1 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2.2.1/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md) · [**Join Discord**](https://discord.gg/zAtEXRFdM2) · [Instagram @ksrikarnarayanan](https://www.instagram.com/ksrikarnarayanan/)
+[**Download v2.2.1 (ZIP)**](docs/downloads/Pokemon-Project-Atlas-v2.2.1.zip) · [v2.2.1 website](https://thatrandomdudethere.github.io/Pokemon-Project-Atlas/v2.2.1/) · [Report a bug](https://github.com/thatrandomdudethere/Pokemon-Project-Atlas/issues/new?template=bug_report.md) · [**Join Discord**](https://discord.gg/zAtEXRFdM2) · 
 
 ![Project Atlas v2.2.1 title screen](docs/assets/project-atlas-v2.2.1-title.png)
 
